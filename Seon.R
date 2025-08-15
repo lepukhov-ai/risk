@@ -9,7 +9,7 @@ all_seon$TransactionID <- 'NULL'
 
 api_key <- 'eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImFuZHJleS5sZXB1a2hvdkBpbmRyaXZlci5jb20iLCJkaXNwbGF5TmFtZSI6IkFuZHJleSBMZXB1a2hvdiIsImlzVGVzdCI6ZmFsc2UsImV4cCI6MTc1MTkwNDEwNn0.LAVU_WdVuIExsdoVQXbazk_xodwKOSz_y50ab1kZ1PPJoSq15Oa7unSVZDEZx1RCylqwyw-fxZ5HcKRyxl-TV7iomSF9Ggu5V7UVqdZciFcaDPRcxByt14HUqq6OvKp_2016-z9Dy0xGUHMn5ZYixZ3TJEcQV2ddYYvNNROTf5Ar_X3ICPBgbpJgehtIbgjCr7JXNppvB9JNDIwNKA_tJQ9_dMP3sPpsgviGovr1V_6SAxmhNQMOwqZTRKFLT66tZHzNp0KIoF6kmSq73MWMU5NNvremDrU2Y1dUdw31_IvJSNT5rYkjfq7w4mE81nLbU41S8VMLZPIQNHRm9mzNOw'
 
-for (i in c(8573:nrow(all_seon))){
+for (i in c(1:nrow(all_seon))){
 s3key <- all_seon[i,]$s3key
 s3key_formated <- stringr::str_replace_all(s3key, '/', '%2F')
 url <- paste0('https://ncc-cf.latam-mx.usea1.aws.indriverapp.com/api/v1/admin/own-funding/raw/partners-data?key=', s3key_formated)
